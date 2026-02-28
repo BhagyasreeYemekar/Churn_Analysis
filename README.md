@@ -6,9 +6,9 @@ builds a predictive model to identify at-risk customers and quantifies the
 ROI of a model-driven retention program.
 
 ## Key Results
-- Random Forest model: AUC X.XX
+- Random Forest model: AUC 0.83
 - Top 20% risk targeting captures ~61% of all churners
-- Estimated $XX,XXX annual revenue recovered at XXX% program ROI
+- Estimated $41,340 annual revenue recovered at 194% program ROI
 
 ## Project Structure
 ```
